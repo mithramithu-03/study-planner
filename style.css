@@ -1,0 +1,12 @@
+body { font-family: Verdana, sans-serif; background: #f3f6f4; color: #1d2b24; margin: 0; }
+header, footer { background: #1f5c43; color: white; padding: 16px 20px; }
+nav a { color: white; margin-right: 16px; }
+main { max-width: 700px; margin: auto; padding: 16px; }
+section { background: white; border: 1px solid #cddbd3; padding: 16px; margin-bottom: 18px; }
+input, select, button { font: inherit; padding: 8px; margin: 4px 0; }
+button { background: #1f5c43; color: white; border: none; cursor: pointer; }
+li { padding: 8px 0; border-bottom: 1px solid #ddd; }
+li button { float: right; background: #a63d2f; padding: 2px 8px; }
+progress { width: 100%; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border: 1px solid #bbb; padding: 8px; text-align: left; }

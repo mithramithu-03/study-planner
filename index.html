@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Study Planner</h1>
+    <nav><a href="#tasks">Tasks</a><a href="#week">Weekly plan</a></nav>
+  </header>
+  <main>
+    <section>
+      <p>Today is <time id="today"></time></p>
+      <label>Exam date: <input type="date" id="exam"></label>
+      <p><output id="left">Pick your exam date</output></p>
+    </section>
+
+    <section id="tasks">
+      <h2>Tasks</h2>
+      <form id="form">
+        <input id="task" list="subjects" placeholder="What will you study?" required>
+        <datalist id="subjects">
+          <option value="Web Essentials"><option value="DBMS"><option value="Data Structures">
+        </datalist>
+        <button>Add</button>
+      </form>
+      <search><input type="search" id="find" placeholder="Search tasks"></search>
+      <ul id="list"></ul>
+      <progress id="bar" value="0" max="1"></progress>
+      <output id="status"></output>
+    </section>
+
+    <section id="week">
+      <h2>Weekly plan</h2>
+      <table>
+        <tr><th>Day</th><th>Subject</th></tr>
+        <tr><td>Mon, Thu</td><td>Web Essentials</td></tr>
+        <tr><td>Tue, Fri</td><td>DBMS</td></tr>
+        <tr><td>Wed, Sat</td><td>Data Structures</td></tr>
+      </table>
+    </section>
+
+    <button command="show-modal" commandfor="help">How to use</button>
+    <dialog id="help">
+      <p>Add tasks and tick them when finished. They stay saved after refresh.</p>
+      <button command="close" commandfor="help">Close</button>
+    </dialog>
+  </main>
+  <footer>Web Essentials micro project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
